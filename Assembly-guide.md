@@ -9,7 +9,7 @@ Lets start with some cable preparation. From left to right: Display connector, m
 
 _Please do not comment my soldering, I know how poor I'm in this area ;-)_
 ![IMG_1408](https://user-images.githubusercontent.com/31905125/154853103-d469c4c9-1519-4e5e-96ec-831dd31127f7.JPEG)
-Connect everything together as described in wiring diagram.
+Connect everything together as described in wiring diagram. **Don't forget to dial your StepDown converter to 4.8 V on output!**
 
 _I recommend to shorten you cables not too much as it is nightmare to assemble everything together with short cables. Those are too short and to put everything together at the end was a bit challenging._
 ![IMG_1414](https://user-images.githubusercontent.com/31905125/154853109-28bd7058-bbe5-48d1-b9fe-03bfaeec7ef7.JPEG)
