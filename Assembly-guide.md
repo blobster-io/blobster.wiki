@@ -59,8 +59,8 @@ _Sorry for the picture quality and I'm sure that this step should be described m
 # Arm
 Prepare the arm you have chosen. There are all three currently avalable versions and material used for them on the picture below. Regarding the printable files provided:
 1. Arm - is expected to be covered by the aluminium tape round pad. The very newest, haven't beet testing it yet, but looks very promising,
-2. Armsiliconepad - is expected to be equiped with rounded 0.8 mm thickness silicone pad. I cut it from my wife's baking mat and fixed it with double sided thin (!) 3M tape. It gives great results - but I believe that the aluminium version above will speed up the blob cooling process.
-3. Arm16mmPin - the original one, similar to BB3D Purge Mechanism. Standard 16 mm carpet pin is used for surface - see the picture for what I mean by that "standard carpet pin". It gives good results, but has some limitations. Don't forget to cut of the pin at the bottom when mounted!
+1. Armsiliconepad - is expected to be equiped with rounded 0.8 mm thickness silicone pad. I cut it from my wife's baking mat and fixed it with double sided thin (!) 3M tape. It gives great results - but I believe that the aluminium version above will speed up the blob cooling process.
+1. Arm16mmPin - the original one, similar to BB3D Purge Mechanism. Standard 16 mm carpet pin is used for surface - see the picture for what I mean by that "standard carpet pin". It gives good results, but has some limitations. Don't forget to cut of the pin at the bottom when mounted!
 ![IMG_1438](https://user-images.githubusercontent.com/31905125/154853224-57a5ece8-6509-4a31-82bb-75ee2cd2a75a.JPEG)
 # Horseshoe
 Mount horseshoe to the arm of your choice as shown on the picture below.
