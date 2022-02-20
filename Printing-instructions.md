@@ -26,7 +26,7 @@ Everything is oriented as expected to be printed and I took care about supportle
 
 Enjoy! And remember - just at your own risk. Neither any kind of responsibility neither any kind of claims will be accepted!
 
-##Warning
+# Warning
 
 **EXTREME IMPORTANT WARNING - YOU CAN HURT YOUR BLOBSTER OR PRINTER WHEN NOT RESPECTED!!!**
 
