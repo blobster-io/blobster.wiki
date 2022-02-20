@@ -1,4 +1,4 @@
-# HOW-TO PRINT BLOBSTER
+# Overall experience
 
 I did not performed any tests regarding the different materials than mentioned below as I was betting for sure from my point of view. The following setup works for me (after thousands of blobs the printed pieces look like new) but can imagine it can be simplified regarding material and nozzle usage. There's plenty of space for everyone to try different setups.
 
@@ -12,7 +12,7 @@ I printed Gear (2x) and Kicker with 0.25 nozzle because of very fine inside grip
 
 And last but not least - the Horseshoe. I used only high temperature resistant materials for printing it, Polymaker CoPa and DSM Arnitel 2060HT at the end (it's costly but really great). I can imagine that some ABS or PC can be used as well when it will be covered by aluminium tape i.e. - another big playground for investigation. If you'll have problem in that area I'm fine to send you few pieces printed (very limited offer - will do it just until it will overgrow my possibilities). I paid $200 for 1 kg spool and used just a few gramms of it until now (please note that I have 2.85 mm filament, so don't ask me to cut a piece for you unless you have compatible printer).  
 
-## The verified print setups are:
+# The verified print setups
 
 Printer = Ultimaker S5 Pro Bundle
 
@@ -26,7 +26,7 @@ Everything is oriented as expected to be printed and I took care about supportle
 
 Enjoy! And remember - just at your own risk. Neither any kind of responsibility neither any kind of claims will be accepted!
 
-### EXTREME IMPORTANT WARNING - YOU CAN HURT YOUR BLOBSTER OR PRINTER WHEN NOT RESPECTED!!!
+**EXTREME IMPORTANT WARNING - YOU CAN HURT YOUR BLOBSTER OR PRINTER WHEN NOT RESPECTED!!!**
 
 Before you'll mount your servos to Blobster and turn it on for the first time and before you'll run the GCODE script provided for the first time on your printer just ask me for assistence. There's a not yet documented routine which is necessary to follow at the beginning to calibrate everything for your Blobster and printer. There are several hardoded parameters in Arduino code which should be carefully changed for your setup, I'll guide you through. We should change this ASAP but it is as it is for now.
 
