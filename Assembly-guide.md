@@ -5,7 +5,7 @@ We are going to start with electronic part of Blobster. You can see the main par
 
 _While working on electronic I was printing the new version of Base (equipped with microSD card mount) so the Base color changes in further pictures._
 ![IMG_1407](https://user-images.githubusercontent.com/31905125/154853101-f305b00e-836d-4bc6-902b-348bb47105f6.JPEG)
-Lets start with some cable preparation. From left to right: Display connector, microSD card reader and something what I call "servo cube" - it allows you to connect servo connectors (it's good idea to keep them for possible future change) and to save some complex wiring. It's simply thing built from small piece of breadboard which connect all servo's VCC and GND to just two wires and the aother three wires are going to be connected to Arduino as described in wiring diagram.
+Lets start with some cable preparation. From left to right: Display connector, microSD card reader and something what I call "servo cube" - it allows you to connect servo connectors (it's good idea to keep them for possible future change) and to save some complex wiring. It's simply thing built from small piece of breadboard which connects all servo's VCC and GND to just two wires and the another three wires are going to be connected to Arduino as described in wiring diagram.
 
 _Please do not comment my soldering, I know how poor I'm in this area ;-)_
 ![IMG_1408](https://user-images.githubusercontent.com/31905125/154853103-d469c4c9-1519-4e5e-96ec-831dd31127f7.JPEG)
