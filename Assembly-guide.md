@@ -11,7 +11,7 @@ _Please do not comment my soldering, I know how poor I'm in this area ;-)_
 ![IMG_1408](https://user-images.githubusercontent.com/31905125/154853103-d469c4c9-1519-4e5e-96ec-831dd31127f7.JPEG)
 Connect everything together as described in wiring diagram.
 
-_I recommend to shorten you cables not too much as it is to assembly everything together with short cables. Those are too short and to put everything together at the end was a bit challenging._
+_I recommend to shorten you cables not too much as it is nightmare to assemble everything together with short cables. Those are too short and to put everything together at the end was a bit challenging._
 ![IMG_1414](https://user-images.githubusercontent.com/31905125/154853109-28bd7058-bbe5-48d1-b9fe-03bfaeec7ef7.JPEG)
 # Mounting the display
 First of all clean up your print to be able to fit the display in place easily and with no space between it and the front of the Base.
