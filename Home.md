@@ -1,6 +1,6 @@
 # Welcome to the Blobster Wiki!
 
-It is expected be the hub for the all guides and information related to Blobster project. It is still in its infancy but allows skilled people to build their on Blobster yet ;-)
+It is expected be the hub for the all guides and information related to Blobster project. It is still in its infancy but allows skilled people to build their onw Blobster yet ;-)
 
 Happy blobsting!
 
