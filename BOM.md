@@ -8,6 +8,8 @@ Czech site verified: https://www.laskakit.cz/arduino-nano-every--original/
 ### 1.3" 128x64 OLED I2C display
 https://www.alibaba.com/product-detail/GME12864-80-White-IIC-I2C-SH1106_1600237129885.html
 
+https://www.amazon.com/MakerFocus-128X64-1-3-Inch-SSD1106/dp/B08V97FYD2
+
 Czech site verified: https://www.laskakit.cz/oled-displej-bily-128x64-1-3--i2c/
 
 ### StepDown convertor
