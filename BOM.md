@@ -18,6 +18,8 @@ https://www.amazon.com/LM2596-Converter-Module-Supply-1-23V-30V/dp/B008BHAV4Y/
 Czech site verified: https://dratek.cz/arduino/1303-stepdown-nastavitelny-menic-s-lm2596-dc-dc.html
 
 ### Induction sensor
+https://www.amazon.com/TL-W5MC1-Inductive-Proximity-Sensor-Detection/dp/B07KM99RJ4
+
 https://www.amazon.co.uk/TL-W5MC1-Sensor-Switch-Reliable-Detecting/dp/B099PYCX9V
 
 Czech site verified: https://dratek.cz/arduino/1515-spinac-bezkontaktni-indukcni-tl-w5mc1-npn-dc-6-36v.html
