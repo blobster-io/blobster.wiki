@@ -1,10 +1,11 @@
 You are going to need following electronic parts to build your own Blobster. BOM is not yet "globalized", sorry for the links to sites in various countries (Czech sites, where I obtained the parts for Blobster's prototype are listed as well. Hopefully it will change soon.
 
-Arduino Nano Every
+### Arduino Nano Every
 https://www.amazon.com/Arduino-Nano-Every-Single-Board/dp/B07VX7MX27/
+
 https://www.laskakit.cz/arduino-nano-every--original/
 
-1.3" 128x64 OLED I2C display
+### 1.3" 128x64 OLED I2C display
 https://www.alibaba.com/product-detail/GME12864-80-White-IIC-I2C-SH1106_1600237129885.html
 https://www.laskakit.cz/oled-displej-bily-128x64-1-3--i2c/
 
